@@ -1,21 +1,21 @@
 # 3D Printer Card
 
-[Deutsch](README.md) · Version 0.1.6.
+[Deutsch](README.md) · Version 0.1.7.
 
 **Works only with Klipper and Moonraker. The Moonraker Home Assistant integration must be installed and configured for each printer.**
 
 - [Required Moonraker integration on GitHub](https://github.com/marcolivierarsenault/moonraker-home-assistant)
-- [Open the Moonraker integration in HACS / Marketplace](https://my.home-assistant.io/redirect/hacs_repository/?owner=marcolivierarsenault&repository=moonraker-home-assistant&category=integration)
+- [Open the Moonraker integration in Marketplace](https://my.home-assistant.io/redirect/hacs_repository/?owner=marcolivierarsenault&repository=moonraker-home-assistant&category=integration)
 
-## Install with HACS
+## Install with Marketplace
 
-[GitHub](https://github.com/rockbaer2007/3d-printer-card) · [Release and ZIP](https://github.com/rockbaer2007/3d-printer-card/releases/tag/v0.1.6) · [Documentation](https://opensource.ugso-software.de/en/projects/3d-printer-card/). No default HACS catalog listing has been requested yet.
+[GitHub](https://github.com/rockbaer2007/3d-printer-card) · [Release and ZIP](https://github.com/rockbaer2007/3d-printer-card/releases/tag/v0.1.7) · [Documentation](https://opensource.ugso-software.de/en/projects/3d-printer-card/). No default Marketplace catalog listing has been requested yet.
 
-[![Open 3D Printer Card in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rockbaer2007&repository=3d-printer-card&category=plugin)
+[![Open 3D Printer Card in Marketplace](assets/marketplace.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rockbaer2007&repository=3d-printer-card&category=plugin)
 
-Use the button or add `https://github.com/rockbaer2007/3d-printer-card` as a **Dashboard** repository under HACS custom repositories and download it. Module resource: `/hacsfiles/3d-printer-card/3d-printer-card.js`. Select **3D Printer Card** in the Home Assistant card picker. Replace an existing local preview resource instead of loading both versions. Existing `custom:moonraker-display-card` configurations remain compatible.
+Use the button or add `https://github.com/rockbaer2007/3d-printer-card` as a **Dashboard** repository under Marketplace custom repositories and download it. Module resource: `/hacsfiles/3d-printer-card/3d-printer-card.js`. Select **3D Printer Card** in the Home Assistant card picker. Replace an existing local preview resource instead of loading both versions. Existing `custom:moonraker-display-card` configurations remain compatible.
 
-For manual installation, back up your settings, copy `3d-printer-card.js` to `/config/www/3d-printer-card/` and register `/local/3d-printer-card/3d-printer-card.js?v=0.1.6` as a JavaScript module. Replace all example entities in `dashboard.yaml`. Reload the browser after updating resources; no HA restart is needed. Tested with Home Assistant 2026.11.3.
+For manual installation, back up your settings, copy `3d-printer-card.js` to `/config/www/3d-printer-card/` and register `/local/3d-printer-card/3d-printer-card.js?v=0.1.7` as a JavaScript module. Replace all example entities in `dashboard.yaml`. Reload the browser after updating resources; no HA restart is needed. Tested with Home Assistant 2026.11.3.
 
 ## Features
 
@@ -32,6 +32,10 @@ Historical charts use Home Assistant Recorder data. The card uses the existing i
 
 ## Development
 
-Node.js 24: `npm ci`, `npm run check`, `npm test`, `npm run build`, `npm run test:browser`. The build copies the compatibility source to the standalone `3d-printer-card.js` HACS artifact. Browser tests intercept all network requests and do not connect to printers or Home Assistant.
+Node.js 24: `npm ci`, `npm run check`, `npm test`, `npm run build`, `npm run test:browser`. The build copies the compatibility source to the standalone `3d-printer-card.js` Marketplace artifact. Browser tests intercept all network requests and do not connect to printers or Home Assistant.
+
+## Forum posts
+
+Ready to copy: [Deutsch](forum/forenbeitrag-de.md) · [English](forum/forum-post-en.md).
 
 MIT license. This is an independent frontend card, not the Moonraker integration itself.

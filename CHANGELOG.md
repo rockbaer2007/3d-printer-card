@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.1.7
+
+- README DE/EN, Dokumentation und Forenbeiträge verwenden die Bezeichnung „Marketplace“.
+- Editorverweis und Card-Beschreibung ebenfalls angepasst.
+- Eigener Marketplace-Button ohne abweichende Beschriftung; Installationsadressen, technische IDs, Profile und Einstellungen bleiben kompatibel.
+- Kopierfertige Forenbeiträge auf Deutsch und Englisch im Ordner `forum`.
+
 ## 0.1.6
 
 - Sichtbarer Card-Name „3D Printer Card“.

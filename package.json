@@ -1,6 +1,6 @@
 {
   "name": "ugso-3d-printer-card",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": true,
   "description": "Home Assistant display card for Klipper and Moonraker. Requires the Moonraker integration.",
   "license": "MIT",

@@ -1,25 +1,25 @@
 # 3D Printer Card
 
-Version 0.1.6 · Home-Assistant-Dashboard-Card für Klipper und Moonraker.
+Version 0.1.7 · Home-Assistant-Dashboard-Card für Klipper und Moonraker.
 
 [English](README.en.md)
 
-## Installation über HACS / Marketplace
+## Installation über Marketplace
 
-[GitHub](https://github.com/rockbaer2007/3d-printer-card) · [Release und ZIP](https://github.com/rockbaer2007/3d-printer-card/releases/tag/v0.1.6) · [Dokumentation](https://opensource.ugso-software.de/projects/3d-printer-card/)
+[GitHub](https://github.com/rockbaer2007/3d-printer-card) · [Release und ZIP](https://github.com/rockbaer2007/3d-printer-card/releases/tag/v0.1.7) · [Dokumentation](https://opensource.ugso-software.de/projects/3d-printer-card/)
 
-[![3D Printer Card in HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rockbaer2007&repository=3d-printer-card&category=plugin)
+[![3D Printer Card im Marketplace öffnen](assets/marketplace.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rockbaer2007&repository=3d-printer-card&category=plugin)
 
-Repository über den Button oder in HACS unter **Benutzerdefinierte Repositories** als **Dashboard** hinzufügen und herunterladen: `https://github.com/rockbaer2007/3d-printer-card`. HACS-Ressource: `/hacsfiles/3d-printer-card/3d-printer-card.js`, Typ JavaScript-Modul. Anschließend in der HA-Card-Auswahl **3D Printer Card** auswählen. Eine Aufnahme in den allgemeinen HACS-Katalog ist ein separater Schritt und noch nicht erfolgt.
+Repository über den Button oder im Marketplace unter **Benutzerdefinierte Repositories** als **Dashboard** hinzufügen und herunterladen: `https://github.com/rockbaer2007/3d-printer-card`. Ressource: `/hacsfiles/3d-printer-card/3d-printer-card.js`, Typ JavaScript-Modul. Anschließend in der HA-Card-Auswahl **3D Printer Card** auswählen. Eine Aufnahme in den allgemeinen Marketplace-Katalog ist ein separater Schritt und noch nicht erfolgt.
 
-Bei Umstieg von der lokalen Testinstallation nur die bisherige eigene Ressource `/local/ugso-moonraker/moonraker-display-card.js?...` durch die HACS-Ressource ersetzen; dieselbe Card nicht über zwei Ressourcen laden. Vorhandene `custom:moonraker-display-card`-Konfigurationen und Profile bleiben kompatibel.
+Bei Umstieg von der lokalen Testinstallation nur die bisherige eigene Ressource `/local/ugso-moonraker/moonraker-display-card.js?...` durch die Marketplace-Ressource ersetzen; dieselbe Card nicht über zwei Ressourcen laden. Vorhandene `custom:moonraker-display-card`-Konfigurationen und Profile bleiben kompatibel.
 
 ## Voraussetzungen
 
 **Funktioniert nur mit Klipper und Moonraker. Die Moonraker-Integration muss in Home Assistant installiert und für den jeweiligen Drucker eingerichtet sein.**
 
 - [Moonraker-Integration auf GitHub](https://github.com/marcolivierarsenault/moonraker-home-assistant)
-- [Moonraker-Integration in HACS / Marketplace öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=marcolivierarsenault&repository=moonraker-home-assistant&category=integration)
+- [Moonraker-Integration im Marketplace öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=marcolivierarsenault&repository=moonraker-home-assistant&category=integration)
 
 Die Integration stellt die Entitäten bereit; die 3D Printer Card zeigt deren Werte an.
 
@@ -33,7 +33,11 @@ Standardbreite: 24 Spalten im normalen HA-Abschnittsraster, Höhe automatisch. D
 
 Einzige Aktion: Druck abbrechen, nur bei printing/paused und betriebsbereitem Drucker, mit Bestätigung und erneuter Zustandsprüfung. Das Drücken des Abbruch-Buttons wird erst nach Bestätigung über den vorhandenen HA-Button ausgeführt. Unbekannter letzter Betätigungszeitpunkt des HA-Buttons ist normal.
 
-Manuelle Installation: Zuerst HA-Einstellungen sichern. `3d-printer-card.js` unter `/config/www/3d-printer-card/` ablegen und `/local/3d-printer-card/3d-printer-card.js?v=0.1.6` als JavaScript-Modul registrieren. `dashboard.yaml` ist eine Vorlage; alle Beispielentitäten durch die eigenen ersetzen. Kein HA-Neustart nötig; nach Ressourcenänderungen den Browser neu laden. Bestehende Profile bleiben kompatibel. Die technische Card-ID `custom:moonraker-display-card` bleibt erhalten.
+Manuelle Installation: Zuerst HA-Einstellungen sichern. `3d-printer-card.js` unter `/config/www/3d-printer-card/` ablegen und `/local/3d-printer-card/3d-printer-card.js?v=0.1.7` als JavaScript-Modul registrieren. `dashboard.yaml` ist eine Vorlage; alle Beispielentitäten durch die eigenen ersetzen. Kein HA-Neustart nötig; nach Ressourcenänderungen den Browser neu laden. Bestehende Profile bleiben kompatibel. Die technische Card-ID `custom:moonraker-display-card` bleibt erhalten.
+
+## Forenbeiträge
+
+Kopierfertig: [Deutsch](forum/forenbeitrag-de.md) · [English](forum/forum-post-en.md).
 
 ## Druckerprofile im visuellen Editor
 
