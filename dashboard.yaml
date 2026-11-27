@@ -1,0 +1,26 @@
+# Example only: replace all entities with your own printer entities.
+title: 3D-Drucker
+views:
+  - title: Büro Ender3 V2
+    path: ender3
+    type: sections
+    max_columns: 4
+    sections:
+      - type: grid
+        column_span: 2
+        cards:
+          - type: custom:moonraker-display-card
+            title: Büro · Ender3 V2
+            profiles:
+              - title: Büro · Ender3 V2
+                entity_prefix: buro_ender3_v2
+                entities:
+                  camera: camera.buro_ender3_v2_web
+                  thumbnail: camera.buro_ender3_v2_thumbnail
+                  cancel: button.buro_ender3_v2_cancel_print
+            hours_to_show: 2
+            show_camera: true
+            show_thumbnail: true
+            grid_options:
+              columns: 24
+              rows: auto
